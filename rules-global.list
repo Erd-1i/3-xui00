@@ -115,6 +115,8 @@ DOMAIN-SUFFIX,plexapp.com
 DOMAIN-SUFFIX,hwdns.net
 DOMAIN-SUFFIX,dangxun.com
 DOMAIN-SUFFIX,rockstargames.com
-DOMAIN,s.rsg.sc
+DOMAIN-SUFFIX,rsg.sc
 DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,battleye.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,pki.goog
